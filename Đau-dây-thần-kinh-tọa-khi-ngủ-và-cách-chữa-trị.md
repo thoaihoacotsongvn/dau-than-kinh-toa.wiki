@@ -16,7 +16,7 @@ Từ những dấu hiệu trên cho thấy, đau dây thần kinh tọa có th�
 
 ## 2. Một số cách chữa đau dây thần kinh tọa khi ngủ hiệu quả
 
-	Để chữa đau thần kinh tọa, chúng ta cần phải chữa trị tận gốc nguyên nhân dẫn đến đau thần kinh, có như vậy mới điều trị dứt điểm chứng bệnh này. Do đó, người bệnh cần đến khám tại bệnh viện để chẩn đoán bệnh và từ đó mới có thể lựa chọn phương pháp điều trị hiệu quả.
+Để chữa đau thần kinh tọa, chúng ta cần phải chữa trị tận gốc nguyên nhân dẫn đến đau thần kinh, có như vậy mới điều trị dứt điểm chứng bệnh này. Do đó, người bệnh cần đến khám tại bệnh viện để chẩn đoán bệnh và từ đó mới có thể lựa chọn phương pháp điều trị hiệu quả.
 	Sau đây là một số cách chữa đau thần kinh tọa để bạn đọc có thể tham khảo:
 * Chữa đau thần kinh tọa bằng thuốc dân gian: 
 - Bài thuốc từ tỏi, tinh bột nghệ và sữa tươi:
